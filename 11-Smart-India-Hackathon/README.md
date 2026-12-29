@@ -1,13 +1,13 @@
+[Portfolio](../README.md)
+
 # Smart India Hackathon
 
-## Overview
+Rohit Bhattacharya reports a first-place result in SIH 2026. The project details and supporting evidence are pending.
 
-This section is reserved for smart india hackathon projects and supporting documentation.
+## Case study checklist
 
-## Contents
-
-Projects, relevant files, and verified results will be added as available.
-
-## Status
-
-Planned — content not yet uploaded.
+- Identify the problem statement, category and team.
+- Explain the design constraint and show the system architecture.
+- Describe individual contributions separately from team work.
+- Provide a reproducible demonstration and measured outcomes.
+- Link the public result or a redacted certificate. Obtain permission before sharing team assets.

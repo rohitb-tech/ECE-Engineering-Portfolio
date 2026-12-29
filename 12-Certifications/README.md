@@ -1,13 +1,7 @@
+[Portfolio](../README.md)
+
 # Certifications
 
-## Overview
+No credentials have been published here yet.
 
-This section is reserved for certifications projects and supporting documentation.
-
-## Contents
-
-Projects, relevant files, and verified results will be added as available.
-
-## Status
-
-Planned — content not yet uploaded.
+For each entry, record the credential title, issuer, issue date and public verification link. Connect the credential to a specific lab or project that uses the skill. Remove personal addresses, student IDs and private access links from any uploaded copy.

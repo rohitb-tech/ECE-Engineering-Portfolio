@@ -1,13 +1,21 @@
-# Wireless Communication
+[Portfolio](../README.md) · [Source](bpsk.py) · [Run log](../13-Technical-Documentation/results.txt)
 
-## Overview
+# BPSK error rate in AWGN
 
-This section is reserved for wireless communication projects and supporting documentation.
+Map bits to −1 or +1. For linear Eb/N0 equal to γ, add real Gaussian noise with variance 1/(2γ). Detect at zero and compare with 0.5 erfc(√γ).
 
-## Contents
 
-Projects, relevant files, and verified results will be added as available.
 
-## Status
+## Run from this folder
 
-Planned — content not yet uploaded.
+```sh
+python bpsk.py
+```
+
+## Verification
+
+At 0, 3 and 6 dB the observed BER was 0.07776, 0.02238 and 0.00238 over 50,000 bits per point. Each estimate was within five theoretical standard errors.
+
+## Lab exercise
+
+Increase the bit count for rare errors. This seed-controlled baseband simulation assumes perfect synchronization and excludes fading.

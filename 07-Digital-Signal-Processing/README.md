@@ -1,13 +1,21 @@
-# Digital Signal Processing
+[Portfolio](../README.md) · [Source](filter.py) · [Run log](../13-Technical-Documentation/results.txt)
 
-## Overview
+# Two-tap FIR noise rejection
 
-This section is reserved for digital signal processing projects and supporting documentation.
+Sample a 5 Hz sine at 200 Hz. Add an alternating ±0.4 disturbance at Nyquist. Averaging adjacent samples cancels the disturbance and introduces a half-sample delay.
 
-## Contents
 
-Projects, relevant files, and verified results will be added as available.
 
-## Status
+## Run from this folder
 
-Planned — content not yet uploaded.
+```sh
+python filter.py
+```
+
+## Verification
+
+RMS error fell from 0.40000 to 0.05534 across 199 aligned output indices. The residual includes the timing shift.
+
+## Lab exercise
+
+Plot samples.csv after running the script. Replace the alternating component with lower-frequency noise and reconsider the expected error bound.

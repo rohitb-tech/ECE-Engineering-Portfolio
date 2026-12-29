@@ -1,0 +1,40 @@
+
+[02-IoT-Projects]
+27 False
+30 True
+29 True
+999 400
+29 True
+28 False
+
+[04-Digital-Electronics]
+256 pairs passed. 15 + 1 gives (0, 1)
+
+[05-Analog-Electronics]
+15.915 Hz  -0.043 dB  -5.71 deg
+159.155 Hz  -3.010 dB  -45.00 deg
+1591.549 Hz  -20.043 dB  -84.29 deg
+
+[06-PCB-and-Hardware-Design]
+3 nets, 8 pads match the RC design
+
+[07-Digital-Signal-Processing]
+RMS error 0.40000 -> 0.05534
+
+[08-Digital-Image-Processing]
+noisy 15.287
+mean 14.928
+median 0.962
+
+[09-Wireless-Communication]
+0 dB  errors=3888  BER=0.07776  theory=0.07865
+3 dB  errors=1119  BER=0.02238  theory=0.02288
+6 dB  errors=119  BER=0.00238  theory=0.00239
+
+[10-Robotics-and-Automation]
+00000 (0, 0)
+10000 (40, 220)
+00100 (130, 130)
+00001 (220, 40)
+11111 (0, 0)
+All eight software checks passed.
