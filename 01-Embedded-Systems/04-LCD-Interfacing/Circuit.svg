@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 1331" width="980" height="1331" font-family="DejaVu Sans, sans-serif"><title>LCD Interfacing</title><rect width="100%" height="100%" fill="#f4f7fb"/>
+<text x="30" y="38" font-size="25" text-anchor="start" fill="#103053">04   /   LCD Interfacing</text>
+<text x="31" y="69" font-size="16" text-anchor="start" fill="#356170">AT89S52 · 12 MHz    •    Point-to-point wiring    /    Repeat labels share a node</text>
+<text x="155" y="104" font-size="14" text-anchor="middle" fill="#006a68">PIN OR NODE</text>
+<text x="480" y="104" font-size="14" text-anchor="middle" fill="#006a68">CONNECTION</text>
+<text x="805" y="104" font-size="14" text-anchor="middle" fill="#006a68">DESTINATION</text>
+<path d="M280 140 H660" stroke="#087d77" stroke-width="3"/>
+<rect x="30" y="120" width="250" height="40" rx="7" fill="#153654"/>
+<text x="155.0" y="145" font-size="15" text-anchor="middle" fill="white">GND</text>
+<rect x="660" y="120" width="290" height="40" rx="7" fill="#145c60"/>
+<text x="805.0" y="145" font-size="15" text-anchor="middle" fill="white">LCD VSS (1) and RW (5)</text>
+<circle cx="280" cy="140" r="4" fill="#16b4a2"/>
+<circle cx="660" cy="140" r="4" fill="#16b4a2"/>
+<path d="M280 195 H660" stroke="#087d77" stroke-width="3"/>
+<rect x="30" y="175" width="250" height="40" rx="7" fill="#153654"/>
+<text x="155.0" y="200" font-size="15" text-anchor="middle" fill="white">+5V</text>
+<rect x="660" y="175" width="290" height="40" rx="7" fill="#145c60"/>
+<text x="805.0" y="200" font-size="15" text-anchor="middle" fill="white">LCD VDD (2)</text>
+<circle cx="280" cy="195" r="4" fill="#16b4a2"/>
+<circle cx="660" cy="195" r="4" fill="#16b4a2"/>
+<path d="M280 250 H660" stroke="#087d77" stroke-width="3"/>
+<rect x="30" y="230" width="250" height="40" rx="7" fill="#153654"/>
+<text x="155.0" y="255" font-size="15" text-anchor="middle" fill="white">Pot wiper</text>
+<rect x="660" y="230" width="290" height="40" rx="7" fill="#145c60"/>
+<text x="805.0" y="255" font-size="15" text-anchor="middle" fill="white">LCD VO (3)</text>
+<rect x="340" y="230" width="280" height="40" rx="7" fill="#daeae9"/>
+<text x="480.0" y="255" font-size="15" text-anchor="middle" fill="#133555">Ends to +5V and GND</text>
+<circle cx="280" cy="250" r="4" fill="#16b4a2"/>
+<circle cx="660" cy="250" r="4" fill="#16b4a2"/>
+<path d="M280 305 H660" stroke="#087d77" stroke-width="3"/>
+<rect x="30" y="285" width="250" height="40" rx="7" fill="#153654"/>
+<text x="155.0" y="310" font-size="15" text-anchor="middle" fill="white">P3.0 (10)</text>
+<rect x="660" y="285" width="290" height="40" rx="7" fill="#145c60"/>
+<text x="805.0" y="310" font-size="15" text-anchor="middle" fill="white">LCD RS (4)</text>
+<circle cx="280" cy="305" r="4" fill="#16b4a2"/>
+<circle cx="660" cy="305" r="4" fill="#16b4a2"/>
+<path d="M280 360 H660" stroke="#087d77" stroke-width="3"/>
+<rect x="30" y="340" width="250" height="40" rx="7" fill="#153654"/>
+<text x="155.0" y="365" font-size="15" text-anchor="middle" fill="white">P3.1 (11)</text>
+<rect x="660" y="340" width="290" height="40" rx="7" fill="#145c60"/>
+<text x="805.0" y="365" font-size="15" text-anchor="middle" fill="white">LCD E (6)</text>
+<circle cx="280" cy="360" r="4" fill="#16b4a2"/>
+<circle cx="660" cy="360" r="4" fill="#16b4a2"/>
+<path d="M280 415 H660" stroke="#087d77" stroke-width="3"/>
+<rect x="30" y="395" width="250" height="40" rx="7" fill="#153654"/>
+<text x="155.0" y="420" font-size="15" text-anchor="middle" fill="white">P2.0 (21)</text>
+<rect x="660" y="395" width="290" height="40" rx="7" fill="#145c60"/>
+<text x="805.0" y="420" font-size="15" text-anchor="middle" fill="white">LCD D0 (7)</text>
+<circle cx="280" cy="415" r="4" fill="#16b4a2"/>
+<circle cx="660" cy="415" r="4" fill="#16b4a2"/>
+<path d="M280 470 H660" stroke="#087d77" stroke-width="3"/>
+<rect x="30" y="450" width="250" height="40" rx="7" fill="#153654"/>
+<text x="155.0" y="475" font-size="15" text-anchor="middle" fill="white">P2.1 (22)</text>
+<rect x="660" y="450" width="290" height="40" rx="7" fill="#145c60"/>
+<text x="805.0" y="475" font-size="15" text-anchor="middle" fill="white">LCD D1 (8)</text>
+<circle cx="280" cy="470" r="4" fill="#16b4a2"/>
+<circle cx="660" cy="470" r="4" fill="#16b4a2"/>
+<path d="M280 525 H660" stroke="#087d77" stroke-width="3"/>
+<rect x="30" y="505" width="250" height="40" rx="7" fill="#153654"/>
+<text x="155.0" y="530" font-size="15" text-anchor="middle" fill="white">P2.2 (23)</text>
+<rect x="660" y="505" width="290" height="40" rx="7" fill="#145c60"/>
+<text x="805.0" y="530" font-size="15" text-anchor="middle" fill="white">LCD D2 (9)</text>
+<circle cx="280" cy="525" r="4" fill="#16b4a2"/>
+<circle cx="660" cy="525" r="4" fill="#16b4a2"/>
+<path d="M280 580 H660" stroke="#087d77" stroke-width="3"/>
+<rect x="30" y="560" width="250" height="40" rx="7" fill="#153654"/>
+<text x="155.0" y="585" font-size="15" text-anchor="middle" fill="white">P2.3 (24)</text>
+<rect x="660" y="560" width="290" height="40" rx="7" fill="#145c60"/>
+<text x="805.0" y="585" font-size="15" text-anchor="middle" fill="white">LCD D3 (10)</text>
+<circle cx="280" cy="580" r="4" fill="#16b4a2"/>
+<circle cx="660" cy="580" r="4" fill="#16b4a2"/>
+<path d="M280 635 H660" stroke="#087d77" stroke-width="3"/>
+<rect x="30" y="615" width="250" height="40" rx="7" fill="#153654"/>
+<text x="155.0" y="640" font-size="15" text-anchor="middle" fill="white">P2.4 (25)</text>
+<rect x="660" y="615" width="290" height="40" rx="7" fill="#145c60"/>
+<text x="805.0" y="640" font-size="15" text-anchor="middle" fill="white">LCD D4 (11)</text>
+<circle cx="280" cy="635" r="4" fill="#16b4a2"/>
+<circle cx="660" cy="635" r="4" fill="#16b4a2"/>
+<path d="M280 690 H660" stroke="#087d77" stroke-width="3"/>
+<rect x="30" y="670" width="250" height="40" rx="7" fill="#153654"/>
+<text x="155.0" y="695" font-size="15" text-anchor="middle" fill="white">P2.5 (26)</text>
+<rect x="660" y="670" width="290" height="40" rx="7" fill="#145c60"/>
+<text x="805.0" y="695" font-size="15" text-anchor="middle" fill="white">LCD D5 (12)</text>
+<circle cx="280" cy="690" r="4" fill="#16b4a2"/>
+<circle cx="660" cy="690" r="4" fill="#16b4a2"/>
+<path d="M280 745 H660" stroke="#087d77" stroke-width="3"/>
+<rect x="30" y="725" width="250" height="40" rx="7" fill="#153654"/>
+<text x="155.0" y="750" font-size="15" text-anchor="middle" fill="white">P2.6 (27)</text>
+<rect x="660" y="725" width="290" height="40" rx="7" fill="#145c60"/>
+<text x="805.0" y="750" font-size="15" text-anchor="middle" fill="white">LCD D6 (13)</text>
+<circle cx="280" cy="745" r="4" fill="#16b4a2"/>
+<circle cx="660" cy="745" r="4" fill="#16b4a2"/>
+<path d="M280 800 H660" stroke="#087d77" stroke-width="3"/>
+<rect x="30" y="780" width="250" height="40" rx="7" fill="#153654"/>
+<text x="155.0" y="805" font-size="15" text-anchor="middle" fill="white">P2.7 (28)</text>
+<rect x="660" y="780" width="290" height="40" rx="7" fill="#145c60"/>
+<text x="805.0" y="805" font-size="15" text-anchor="middle" fill="white">LCD D7 (14)</text>
+<circle cx="280" cy="800" r="4" fill="#16b4a2"/>
+<circle cx="660" cy="800" r="4" fill="#16b4a2"/>
+<path d="M280 855 H660" stroke="#087d77" stroke-width="3"/>
+<rect x="30" y="835" width="250" height="40" rx="7" fill="#153654"/>
+<text x="155.0" y="860" font-size="15" text-anchor="middle" fill="white">VCC (40), EA (31)</text>
+<rect x="660" y="835" width="290" height="40" rx="7" fill="#145c60"/>
+<text x="805.0" y="860" font-size="15" text-anchor="middle" fill="white">+5V</text>
+<circle cx="280" cy="855" r="4" fill="#16b4a2"/>
+<circle cx="660" cy="855" r="4" fill="#16b4a2"/>
+<path d="M280 910 H660" stroke="#087d77" stroke-width="3"/>
+<rect x="30" y="890" width="250" height="40" rx="7" fill="#153654"/>
+<text x="155.0" y="915" font-size="15" text-anchor="middle" fill="white">GND (20)</text>
+<rect x="660" y="890" width="290" height="40" rx="7" fill="#145c60"/>
+<text x="805.0" y="915" font-size="15" text-anchor="middle" fill="white">GND</text>
+<circle cx="280" cy="910" r="4" fill="#16b4a2"/>
+<circle cx="660" cy="910" r="4" fill="#16b4a2"/>
+<path d="M280 965 H660" stroke="#087d77" stroke-width="3"/>
+<rect x="30" y="945" width="250" height="40" rx="7" fill="#153654"/>
+<text x="155.0" y="970" font-size="15" text-anchor="middle" fill="white">VCC (40)</text>
+<rect x="660" y="945" width="290" height="40" rx="7" fill="#145c60"/>
+<text x="805.0" y="970" font-size="15" text-anchor="middle" fill="white">GND</text>
+<rect x="340" y="945" width="280" height="40" rx="7" fill="#daeae9"/>
+<text x="480.0" y="970" font-size="15" text-anchor="middle" fill="#133555">100 nF bypass</text>
+<circle cx="280" cy="965" r="4" fill="#16b4a2"/>
+<circle cx="660" cy="965" r="4" fill="#16b4a2"/>
+<path d="M280 1020 H660" stroke="#087d77" stroke-width="3"/>
+<rect x="30" y="1000" width="250" height="40" rx="7" fill="#153654"/>
+<text x="155.0" y="1025" font-size="15" text-anchor="middle" fill="white">XTAL1 (19)</text>
+<rect x="660" y="1000" width="290" height="40" rx="7" fill="#145c60"/>
+<text x="805.0" y="1025" font-size="15" text-anchor="middle" fill="white">XTAL2 (18)</text>
+<rect x="340" y="1000" width="280" height="40" rx="7" fill="#daeae9"/>
+<text x="480.0" y="1025" font-size="15" text-anchor="middle" fill="#133555">12 MHz crystal</text>
+<circle cx="280" cy="1020" r="4" fill="#16b4a2"/>
+<circle cx="660" cy="1020" r="4" fill="#16b4a2"/>
+<path d="M280 1075 H660" stroke="#087d77" stroke-width="3"/>
+<rect x="30" y="1055" width="250" height="40" rx="7" fill="#153654"/>
+<text x="155.0" y="1080" font-size="15" text-anchor="middle" fill="white">XTAL1 (19)</text>
+<rect x="660" y="1055" width="290" height="40" rx="7" fill="#145c60"/>
+<text x="805.0" y="1080" font-size="15" text-anchor="middle" fill="white">GND</text>
+<rect x="340" y="1055" width="280" height="40" rx="7" fill="#daeae9"/>
+<text x="480.0" y="1080" font-size="15" text-anchor="middle" fill="#133555">22 pF</text>
+<circle cx="280" cy="1075" r="4" fill="#16b4a2"/>
+<circle cx="660" cy="1075" r="4" fill="#16b4a2"/>
+<path d="M280 1130 H660" stroke="#087d77" stroke-width="3"/>
+<rect x="30" y="1110" width="250" height="40" rx="7" fill="#153654"/>
+<text x="155.0" y="1135" font-size="15" text-anchor="middle" fill="white">XTAL2 (18)</text>
+<rect x="660" y="1110" width="290" height="40" rx="7" fill="#145c60"/>
+<text x="805.0" y="1135" font-size="15" text-anchor="middle" fill="white">GND</text>
+<rect x="340" y="1110" width="280" height="40" rx="7" fill="#daeae9"/>
+<text x="480.0" y="1135" font-size="15" text-anchor="middle" fill="#133555">22 pF</text>
+<circle cx="280" cy="1130" r="4" fill="#16b4a2"/>
+<circle cx="660" cy="1130" r="4" fill="#16b4a2"/>
+<path d="M280 1185 H660" stroke="#087d77" stroke-width="3"/>
+<rect x="30" y="1165" width="250" height="40" rx="7" fill="#153654"/>
+<text x="155.0" y="1190" font-size="15" text-anchor="middle" fill="white">RST (9)</text>
+<rect x="660" y="1165" width="290" height="40" rx="7" fill="#145c60"/>
+<text x="805.0" y="1190" font-size="15" text-anchor="middle" fill="white">GND</text>
+<rect x="340" y="1165" width="280" height="40" rx="7" fill="#daeae9"/>
+<text x="480.0" y="1190" font-size="15" text-anchor="middle" fill="#133555">10k</text>
+<circle cx="280" cy="1185" r="4" fill="#16b4a2"/>
+<circle cx="660" cy="1185" r="4" fill="#16b4a2"/>
+<path d="M280 1240 H660" stroke="#087d77" stroke-width="3"/>
+<rect x="30" y="1220" width="250" height="40" rx="7" fill="#153654"/>
+<text x="155.0" y="1245" font-size="15" text-anchor="middle" fill="white">+5V</text>
+<rect x="660" y="1220" width="290" height="40" rx="7" fill="#145c60"/>
+<text x="805.0" y="1245" font-size="15" text-anchor="middle" fill="white">RST (9)</text>
+<rect x="340" y="1220" width="280" height="40" rx="7" fill="#daeae9"/>
+<text x="480.0" y="1245" font-size="15" text-anchor="middle" fill="#133555">10 uF (+ at left)</text>
+<circle cx="280" cy="1240" r="4" fill="#16b4a2"/>
+<circle cx="660" cy="1240" r="4" fill="#16b4a2"/>
+<text x="30" y="1315" font-size="14" text-anchor="start" fill="#39566d">A = anode    /    K = cathode    /    Power off before changing wires. Read the pin table before assembly.</text></svg>

@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 781" width="980" height="781" font-family="DejaVu Sans, sans-serif"><title>Interrupt Based System</title><rect width="100%" height="100%" fill="#f4f7fb"/>
+<text x="30" y="38" font-size="25" text-anchor="start" fill="#103053">09   /   Interrupt Based System</text>
+<text x="31" y="69" font-size="16" text-anchor="start" fill="#356170">AT89S52 · 12 MHz    •    Point-to-point wiring    /    Repeat labels share a node</text>
+<text x="155" y="104" font-size="14" text-anchor="middle" fill="#006a68">PIN OR NODE</text>
+<text x="480" y="104" font-size="14" text-anchor="middle" fill="#006a68">CONNECTION</text>
+<text x="805" y="104" font-size="14" text-anchor="middle" fill="#006a68">DESTINATION</text>
+<path d="M280 140 H660" stroke="#087d77" stroke-width="3"/>
+<rect x="30" y="120" width="250" height="40" rx="7" fill="#153654"/>
+<text x="155.0" y="145" font-size="15" text-anchor="middle" fill="white">P1.0 (1)</text>
+<rect x="660" y="120" width="290" height="40" rx="7" fill="#145c60"/>
+<text x="805.0" y="145" font-size="15" text-anchor="middle" fill="white">Red LED K</text>
+<rect x="340" y="120" width="280" height="40" rx="7" fill="#daeae9"/>
+<text x="480.0" y="145" font-size="15" text-anchor="middle" fill="#133555">LED A via 2.2k to +5V</text>
+<circle cx="280" cy="140" r="4" fill="#16b4a2"/>
+<circle cx="660" cy="140" r="4" fill="#16b4a2"/>
+<path d="M280 195 H660" stroke="#087d77" stroke-width="3"/>
+<rect x="30" y="175" width="250" height="40" rx="7" fill="#153654"/>
+<text x="155.0" y="200" font-size="15" text-anchor="middle" fill="white">P3.2 (12)</text>
+<rect x="660" y="175" width="290" height="40" rx="7" fill="#145c60"/>
+<text x="805.0" y="200" font-size="15" text-anchor="middle" fill="white">GND</text>
+<rect x="340" y="175" width="280" height="40" rx="7" fill="#daeae9"/>
+<text x="480.0" y="200" font-size="15" text-anchor="middle" fill="#133555">Normally open button</text>
+<circle cx="280" cy="195" r="4" fill="#16b4a2"/>
+<circle cx="660" cy="195" r="4" fill="#16b4a2"/>
+<path d="M280 250 H660" stroke="#087d77" stroke-width="3"/>
+<rect x="30" y="230" width="250" height="40" rx="7" fill="#153654"/>
+<text x="155.0" y="255" font-size="15" text-anchor="middle" fill="white">P3.2 (12)</text>
+<rect x="660" y="230" width="290" height="40" rx="7" fill="#145c60"/>
+<text x="805.0" y="255" font-size="15" text-anchor="middle" fill="white">+5V</text>
+<rect x="340" y="230" width="280" height="40" rx="7" fill="#daeae9"/>
+<text x="480.0" y="255" font-size="15" text-anchor="middle" fill="#133555">10k</text>
+<circle cx="280" cy="250" r="4" fill="#16b4a2"/>
+<circle cx="660" cy="250" r="4" fill="#16b4a2"/>
+<path d="M280 305 H660" stroke="#087d77" stroke-width="3"/>
+<rect x="30" y="285" width="250" height="40" rx="7" fill="#153654"/>
+<text x="155.0" y="310" font-size="15" text-anchor="middle" fill="white">VCC (40), EA (31)</text>
+<rect x="660" y="285" width="290" height="40" rx="7" fill="#145c60"/>
+<text x="805.0" y="310" font-size="15" text-anchor="middle" fill="white">+5V</text>
+<circle cx="280" cy="305" r="4" fill="#16b4a2"/>
+<circle cx="660" cy="305" r="4" fill="#16b4a2"/>
+<path d="M280 360 H660" stroke="#087d77" stroke-width="3"/>
+<rect x="30" y="340" width="250" height="40" rx="7" fill="#153654"/>
+<text x="155.0" y="365" font-size="15" text-anchor="middle" fill="white">GND (20)</text>
+<rect x="660" y="340" width="290" height="40" rx="7" fill="#145c60"/>
+<text x="805.0" y="365" font-size="15" text-anchor="middle" fill="white">GND</text>
+<circle cx="280" cy="360" r="4" fill="#16b4a2"/>
+<circle cx="660" cy="360" r="4" fill="#16b4a2"/>
+<path d="M280 415 H660" stroke="#087d77" stroke-width="3"/>
+<rect x="30" y="395" width="250" height="40" rx="7" fill="#153654"/>
+<text x="155.0" y="420" font-size="15" text-anchor="middle" fill="white">VCC (40)</text>
+<rect x="660" y="395" width="290" height="40" rx="7" fill="#145c60"/>
+<text x="805.0" y="420" font-size="15" text-anchor="middle" fill="white">GND</text>
+<rect x="340" y="395" width="280" height="40" rx="7" fill="#daeae9"/>
+<text x="480.0" y="420" font-size="15" text-anchor="middle" fill="#133555">100 nF bypass</text>
+<circle cx="280" cy="415" r="4" fill="#16b4a2"/>
+<circle cx="660" cy="415" r="4" fill="#16b4a2"/>
+<path d="M280 470 H660" stroke="#087d77" stroke-width="3"/>
+<rect x="30" y="450" width="250" height="40" rx="7" fill="#153654"/>
+<text x="155.0" y="475" font-size="15" text-anchor="middle" fill="white">XTAL1 (19)</text>
+<rect x="660" y="450" width="290" height="40" rx="7" fill="#145c60"/>
+<text x="805.0" y="475" font-size="15" text-anchor="middle" fill="white">XTAL2 (18)</text>
+<rect x="340" y="450" width="280" height="40" rx="7" fill="#daeae9"/>
+<text x="480.0" y="475" font-size="15" text-anchor="middle" fill="#133555">12 MHz crystal</text>
+<circle cx="280" cy="470" r="4" fill="#16b4a2"/>
+<circle cx="660" cy="470" r="4" fill="#16b4a2"/>
+<path d="M280 525 H660" stroke="#087d77" stroke-width="3"/>
+<rect x="30" y="505" width="250" height="40" rx="7" fill="#153654"/>
+<text x="155.0" y="530" font-size="15" text-anchor="middle" fill="white">XTAL1 (19)</text>
+<rect x="660" y="505" width="290" height="40" rx="7" fill="#145c60"/>
+<text x="805.0" y="530" font-size="15" text-anchor="middle" fill="white">GND</text>
+<rect x="340" y="505" width="280" height="40" rx="7" fill="#daeae9"/>
+<text x="480.0" y="530" font-size="15" text-anchor="middle" fill="#133555">22 pF</text>
+<circle cx="280" cy="525" r="4" fill="#16b4a2"/>
+<circle cx="660" cy="525" r="4" fill="#16b4a2"/>
+<path d="M280 580 H660" stroke="#087d77" stroke-width="3"/>
+<rect x="30" y="560" width="250" height="40" rx="7" fill="#153654"/>
+<text x="155.0" y="585" font-size="15" text-anchor="middle" fill="white">XTAL2 (18)</text>
+<rect x="660" y="560" width="290" height="40" rx="7" fill="#145c60"/>
+<text x="805.0" y="585" font-size="15" text-anchor="middle" fill="white">GND</text>
+<rect x="340" y="560" width="280" height="40" rx="7" fill="#daeae9"/>
+<text x="480.0" y="585" font-size="15" text-anchor="middle" fill="#133555">22 pF</text>
+<circle cx="280" cy="580" r="4" fill="#16b4a2"/>
+<circle cx="660" cy="580" r="4" fill="#16b4a2"/>
+<path d="M280 635 H660" stroke="#087d77" stroke-width="3"/>
+<rect x="30" y="615" width="250" height="40" rx="7" fill="#153654"/>
+<text x="155.0" y="640" font-size="15" text-anchor="middle" fill="white">RST (9)</text>
+<rect x="660" y="615" width="290" height="40" rx="7" fill="#145c60"/>
+<text x="805.0" y="640" font-size="15" text-anchor="middle" fill="white">GND</text>
+<rect x="340" y="615" width="280" height="40" rx="7" fill="#daeae9"/>
+<text x="480.0" y="640" font-size="15" text-anchor="middle" fill="#133555">10k</text>
+<circle cx="280" cy="635" r="4" fill="#16b4a2"/>
+<circle cx="660" cy="635" r="4" fill="#16b4a2"/>
+<path d="M280 690 H660" stroke="#087d77" stroke-width="3"/>
+<rect x="30" y="670" width="250" height="40" rx="7" fill="#153654"/>
+<text x="155.0" y="695" font-size="15" text-anchor="middle" fill="white">+5V</text>
+<rect x="660" y="670" width="290" height="40" rx="7" fill="#145c60"/>
+<text x="805.0" y="695" font-size="15" text-anchor="middle" fill="white">RST (9)</text>
+<rect x="340" y="670" width="280" height="40" rx="7" fill="#daeae9"/>
+<text x="480.0" y="695" font-size="15" text-anchor="middle" fill="#133555">10 uF (+ at left)</text>
+<circle cx="280" cy="690" r="4" fill="#16b4a2"/>
+<circle cx="660" cy="690" r="4" fill="#16b4a2"/>
+<text x="30" y="765" font-size="14" text-anchor="start" fill="#39566d">A = anode    /    K = cathode    /    Power off before changing wires. Read the pin table before assembly.</text></svg>
